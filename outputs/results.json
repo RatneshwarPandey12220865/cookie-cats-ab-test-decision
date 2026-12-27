@@ -1,0 +1,65 @@
+{
+  "players": 90189,
+  "n_control": 44700,
+  "n_test": 45489,
+  "srm": {
+    "p_value": 0.008607987810836262,
+    "mismatch": true,
+    "missing_if_5050": 789
+  },
+  "retention_1": {
+    "control_rate": 0.4481879194630872,
+    "test_rate": 0.44228274967574577,
+    "diff_pp": -0.5905169787341458,
+    "relative_change_pct": -1.317565585974659,
+    "ci95_low_pp": -1.2392558656738064,
+    "ci95_high_pp": 0.058221908205514844,
+    "z": -1.7840862247974725,
+    "p_value": 0.07440965529691913
+  },
+  "retention_7": {
+    "control_rate": 0.19020134228187918,
+    "test_rate": 0.18200004396667327,
+    "diff_pp": -0.8201298315205913,
+    "relative_change_pct": -4.311903489646016,
+    "ci95_low_pp": -1.328164577146224,
+    "ci95_high_pp": -0.3120950858949586,
+    "z": -3.164358912748191,
+    "p_value": 0.001554249975614329
+  },
+  "worst_case_missing_players": {
+    "retention_1": {
+      "control_rate": 0.4404141660621249,
+      "test_rate": 0.44228274967574577,
+      "diff_pp": 0.18685836136208556,
+      "relative_change_pct": 0.42427872616551415,
+      "ci95_low_pp": -0.45846652450878084,
+      "ci95_high_pp": 0.832183247232952,
+      "z": 0.5675307863996656,
+      "p_value": 0.5703536162332734
+    },
+    "retention_7": {
+      "control_rate": 0.1869023280353492,
+      "test_rate": 0.18200004396667327,
+      "diff_pp": -0.4902284068675933,
+      "relative_change_pct": -2.622912255939773,
+      "ci95_low_pp": -0.9942799023772557,
+      "ci95_high_pp": 0.013823088642069166,
+      "z": -1.9062109681481678,
+      "p_value": 0.05662283978026086
+    }
+  },
+  "prob_test_better_day7": 0.000804,
+  "rounds": {
+    "max": 49854,
+    "median_control": 17.0,
+    "median_test": 16.0,
+    "mean_control": 52.45626398210291,
+    "mean_test": 51.29877552814966,
+    "mean_control_no_outlier": 51.342110561757536,
+    "mannwhitney_p": 0.05020880772044255
+  },
+  "share_with_30plus_rounds": 0.3688809056536828,
+  "mde_day7_pp": 0.7322700523300162,
+  "day7_players_lost_per_100k_installs": 820.1298315205913
+}
